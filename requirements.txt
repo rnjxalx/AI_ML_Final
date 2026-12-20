@@ -1,0 +1,7 @@
+# Python 3.10
+numpy==1.26.4
+torch==2.8.0
+matplotlib==3.10.9
+# Optional video extraction (p1)
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86

@@ -1,0 +1,122 @@
+[
+  {
+    "segment_id": 1,
+    "action_label": "C01",
+    "video_start_frame": 55,
+    "video_end_frame_exclusive": 109
+  },
+  {
+    "segment_id": 2,
+    "action_label": "C02",
+    "video_start_frame": 109,
+    "video_end_frame_exclusive": 158
+  },
+  {
+    "segment_id": 3,
+    "action_label": "C03",
+    "video_start_frame": 158,
+    "video_end_frame_exclusive": 250
+  },
+  {
+    "segment_id": 4,
+    "action_label": "C04",
+    "video_start_frame": 250,
+    "video_end_frame_exclusive": 337
+  },
+  {
+    "segment_id": 5,
+    "action_label": "C05",
+    "video_start_frame": 337,
+    "video_end_frame_exclusive": 440
+  },
+  {
+    "segment_id": 6,
+    "action_label": "C06",
+    "video_start_frame": 440,
+    "video_end_frame_exclusive": 487
+  },
+  {
+    "segment_id": 7,
+    "action_label": "C07",
+    "video_start_frame": 487,
+    "video_end_frame_exclusive": 535
+  },
+  {
+    "segment_id": 8,
+    "action_label": "C03",
+    "video_start_frame": 535,
+    "video_end_frame_exclusive": 627
+  },
+  {
+    "segment_id": 9,
+    "action_label": "C04",
+    "video_start_frame": 627,
+    "video_end_frame_exclusive": 714
+  },
+  {
+    "segment_id": 10,
+    "action_label": "C05",
+    "video_start_frame": 714,
+    "video_end_frame_exclusive": 817
+  },
+  {
+    "segment_id": 11,
+    "action_label": "C08",
+    "video_start_frame": 817,
+    "video_end_frame_exclusive": 910
+  },
+  {
+    "segment_id": 12,
+    "action_label": "C09",
+    "video_start_frame": 910,
+    "video_end_frame_exclusive": 1004
+  },
+  {
+    "segment_id": 13,
+    "action_label": "C10",
+    "video_start_frame": 1004,
+    "video_end_frame_exclusive": 1106
+  },
+  {
+    "segment_id": 14,
+    "action_label": "C11",
+    "video_start_frame": 1106,
+    "video_end_frame_exclusive": 1191
+  },
+  {
+    "segment_id": 15,
+    "action_label": "C12",
+    "video_start_frame": 1191,
+    "video_end_frame_exclusive": 1245
+  },
+  {
+    "segment_id": 16,
+    "action_label": "C07",
+    "video_start_frame": 1245,
+    "video_end_frame_exclusive": 1290
+  },
+  {
+    "segment_id": 17,
+    "action_label": "C13",
+    "video_start_frame": 1290,
+    "video_end_frame_exclusive": 1389
+  },
+  {
+    "segment_id": 18,
+    "action_label": "C14",
+    "video_start_frame": 1389,
+    "video_end_frame_exclusive": 1481
+  },
+  {
+    "segment_id": 19,
+    "action_label": "C15",
+    "video_start_frame": 1481,
+    "video_end_frame_exclusive": 1572
+  },
+  {
+    "segment_id": 20,
+    "action_label": "C15",
+    "video_start_frame": 1572,
+    "video_end_frame_exclusive": 1664
+  }
+]

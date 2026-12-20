@@ -1,0 +1,17 @@
+{
+  "joined_hands_sway": 0,
+  "open_bend_rise": 1,
+  "bent_arm_twist": 2,
+  "hip_hand_alternating_hop": 3,
+  "palms_front_turn": 4,
+  "crossed_arms_side_pose": 5,
+  "joined_hands_diagonal_move": 6,
+  "large_arm_circle": 7,
+  "sequential_arm_raise_lower": 8,
+  "ear_hand_reach_sway": 9,
+  "alternating_arms_forward_bend": 10,
+  "hands_on_hips_pose": 11,
+  "low_hands_in_out": 12,
+  "overhead_arms_side_sway": 13,
+  "point_and_open_combo": 14
+}

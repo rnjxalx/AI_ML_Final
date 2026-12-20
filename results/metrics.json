@@ -1,0 +1,42 @@
+{
+  "val": {
+    "raw_windows": {
+      "correct": 71,
+      "total": 81,
+      "accuracy": 0.8765432098765432,
+      "macro_f1": 0.8628638028638029
+    },
+    "windows": {
+      "correct": 76,
+      "total": 81,
+      "accuracy": 0.9382716049382716,
+      "macro_f1": 0.9416317016317016
+    },
+    "videos": {
+      "correct": 15,
+      "total": 15,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "test": {
+    "raw_windows": {
+      "correct": 105,
+      "total": 132,
+      "accuracy": 0.7954545454545454,
+      "macro_f1": 0.8129942441494814
+    },
+    "windows": {
+      "correct": 109,
+      "total": 132,
+      "accuracy": 0.8257575757575758,
+      "macro_f1": 0.8309390795660819
+    },
+    "videos": {
+      "correct": 27,
+      "total": 30,
+      "accuracy": 0.9,
+      "macro_f1": 0.8977777777777777
+    }
+  }
+}
